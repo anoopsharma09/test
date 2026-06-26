@@ -1,0 +1,1 @@
+{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","digest":"sha256:5dbbb98636bdcb802b12530a74a2e71e3be44456a4a117062a52878e5aeee373","size":16511,"annotations":{"io.containerd.image.name":"docker.io/library/combined-inference-gateway:0.0.2","org.opencontainers.image.ref.name":"0.0.2"}}]}
